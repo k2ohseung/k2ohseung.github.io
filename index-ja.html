@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head><script>(function(){try{var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawler|spider|slurp|bingpreview|facebookexternalhit|headless/i.test(ua))return;var lang=(navigator.language||'').toLowerCase();var saved=null;try{saved=localStorage.getItem('lang');}catch(e){}if((saved?saved==='ko':lang.indexOf('ko')===0)&&!/index\.html$/i.test(location.pathname)){location.replace('index.html'+location.search+location.hash);}}catch(e){}})();</script> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-0V9QD32P1W"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-0V9QD32P1W'); </script>
+<head><script>(function(){try{var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawler|spider|slurp|bingpreview|facebookexternalhit|headless/i.test(ua))return;var lang=(navigator.language||'').toLowerCase();var saved=null;try{var q=new URLSearchParams(location.search).get('lang');if(q==='ko'||q==='ja'){saved=q;localStorage.setItem('lang',q);}else{saved=localStorage.getItem('lang');}}catch(e){}if((saved?saved==='ko':lang.indexOf('ko')===0)&&!/index\.html$/i.test(location.pathname)){location.replace('index.html'+location.search+location.hash);}}catch(e){}})();</script> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-0V9QD32P1W"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-0V9QD32P1W'); </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>ジョンガチプ黒ヤギスープ｜テグの黒ヤギ健康料理専門店</title>
@@ -152,7 +152,7 @@ footer{
     <a href="#menu">メニュー</a>
     <a href="#map">アクセス</a>
     
-  <a class="lang" href="index.html" onclick="try{localStorage.setItem('lang','ko');}catch(e){}">한국어</a></nav>
+  <a class="lang" href="index.html?lang=ko" onclick="try{localStorage.setItem('lang','ko');}catch(e){}">한국어</a></nav>
 </header>
 <div class="hero">
   <p class="badge">慶北・義城で自家飼育した黒ヤギだけを使用します</p>

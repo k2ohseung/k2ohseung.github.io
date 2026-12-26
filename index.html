@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><script>(function(){try{var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawler|spider|slurp|bingpreview|facebookexternalhit|headless/i.test(ua))return;var lang=(navigator.language||'').toLowerCase();if(lang.indexOf('ja')===0&&!/index-ja\.html$/i.test(location.pathname)){location.replace('index-ja.html'+location.search+location.hash);}}catch(e){}})();</script> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VSQD32P1W"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-0VSQD32P1W'); </script>
+<head><script>(function(){try{var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawler|spider|slurp|bingpreview|facebookexternalhit|headless/i.test(ua))return;var lang=(navigator.language||'').toLowerCase();var saved=null;try{saved=localStorage.getItem('lang');}catch(e){}if((saved?saved==='ja':lang.indexOf('ja')===0)&&!/index-ja\.html$/i.test(location.pathname)){location.replace('index-ja.html'+location.search+location.hash);}}catch(e){}})();</script> <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VSQD32P1W"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-0VSQD32P1W'); </script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>종가집 흑염소탕 | 대구 흑염소탕 · 보양식 전문</title>
@@ -57,7 +57,7 @@
     padding:16px 20px; max-width:960px; margin:0 auto;
     font-weight:700; font-size:18px;
   }
-  .topbar nav a{text-decoration:none; margin-left:18px;}
+  .topbar nav a{text-decoration:none; margin-left:18px;} .topbar .lang{font-size:13px;font-weight:400;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px;}
   
   .hero{text-align:center; padding:28px 20px 44px;}
   .badge{
@@ -153,7 +153,7 @@
     <a href="#menu">메뉴</a>
     <a href="#map">오시는 길</a>
     
-  </nav>
+  <a class="lang" href="index-ja.html" onclick="try{localStorage.setItem('lang','ja');}catch(e){}">日本語</a></nav>
 </header>
 
 <div class="hero">
